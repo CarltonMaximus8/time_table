@@ -29,7 +29,7 @@ Execute the program using runserver command.
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Saveetha Narenth Slot Timetable</title>
+    <title>Saveetha Carlton Maximus A Slot Timetable</title>
 
     <style>
         * {
@@ -53,7 +53,7 @@ Execute the program using runserver command.
 
         /* Header */
         header {
-            background: #193b87;
+            background: #be111d;
             color: white;
             text-align: center;
             padding: 20px;
@@ -68,7 +68,7 @@ Execute the program using runserver command.
         }
 
         h2 {
-            color: #193b87;
+            color: #c81022;
             text-align: center;
             margin: 25px;
         }
@@ -91,7 +91,7 @@ Execute the program using runserver command.
         }
 
         th {
-            background: #193b87;
+            background: #b51010;
             color: white;
             padding: 16px;
         }
@@ -120,15 +120,12 @@ Execute the program using runserver command.
 
 <body>
 
-    <!-- COLLEGE IMAGE -->
-    <div class="banner">
-        <img src="{% static 'myapp/Saveetha.jpeg' %}"
-             alt="Saveetha Engineering College">
-    </div>
-
+    
     <!-- HEADER -->
     <header>
         <h1>STUDENT SLOT TIMETABLE</h1>
+        <br>
+        <h3>Carlton Maximus A 212225040052</h3>
         <p>Saveetha Engineering College</p>
     </header>
 
@@ -208,6 +205,7 @@ Execute the program using runserver command.
 ```
 # OUTPUT:
 
-![Timetable Output](output/Screenshot%202026-12-03%20212935.png)
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/545239ea-3c4a-40bb-ada4-2d80483e1b96" />
+
 # RESULT:
 The program for creating slot timetable using basic HTML tags is executed successfully.
