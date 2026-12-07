@@ -1,6 +1,6 @@
-# Ex03 Time Table
-# Date:28/11/2025
-# AIM
+# Ex04 Time Table
+# Date:03-12-2026
+# AIM:
 To write a html webpage page to display your slot timetable.
 
 # ALGORITHM
@@ -23,161 +23,191 @@ Add your timetable using `<td>` tag.
 Execute the program using runserver command.
 
 # PROGRAM
+```
 
 {% load static %}
-
 <!DOCTYPE html>
-
 <html>
-    <head>
-        <title>SLOT TIMETABLE</title>
+<head>
+    <title>Saveetha Narenth Slot Timetable</title>
 
-        <link rel="stylesheet" href="{% static 'CSS.css' %}">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-        <link rel="icon" href="{% static 'SEC-Logo-1.png'%}">
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f4fa;
+        }
 
-    </head>
+        /* College Image */
+        .banner img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            display: block;
+            background: white;
+        }
 
-    <body>
-        <center>
-            <img src = "{% static 'SAVEETHA.png' %}" height="100" width="700">
-        </center>    
-        <h2>SLOT TIMETABLE</h2>
-        <h3>carlton maximus-25006709</h3>
-        <center>
+        /* Header */
+        header {
+            background: #193b87;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            color: #193b87;
+            text-align: center;
+            margin: 25px;
+        }
+
+        /* Timetable Container */
+        .container {
+            width: 95%;
+            margin: 20px auto;
+            overflow-x: auto;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            background: white;
+        }
+
+        th {
+            background: #193b87;
+            color: white;
+            padding: 16px;
+        }
+
+        td {
+            padding: 16px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background: #eaf1ff;
+        }
+
+        tr:hover {
+            background: #d5e4ff;
+        }
+
+        .break {
+            background: #aa4848;
+            color: white;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- COLLEGE IMAGE -->
+    <div class="banner">
+        <img src="{% static 'myapp/Saveetha.jpeg' %}"
+             alt="Saveetha Engineering College">
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <h1>STUDENT SLOT TIMETABLE</h1>
+        <p>Saveetha Engineering College</p>
+    </header>
+
+    <!-- TIMETABLE -->
+    <div class="container">
+
+        <h2>Weekly Class Timetable</h2>
+
         <table>
-        <tr>
-            <th> DAY/TIME</th>
-            <th> MONDAY</th>
-            <th> TUESDAY</th>
-            <th> WEDNESDAY</th>
-            <th> THURSDAY</th>
-            <th> FRIDAY</th>
-            <th> SATURDAY</th>
-        </tr>
-        <tr>
-            <td><b>8:00 - 10:00</b></td>
-            <td colspan="3"style="text-align:center";>web</td>
-            <td rowspan="2"text-align="center";>free</td>
-            <td>free</td>
-            <td>pyt</td>
-         </tr>
-         <tr>
-            <td><b>10:00 - 12:00</b></td>
-            <td>eng</td>
-            <td>pyt</td>
-            <td>free</td>
-            <td>eng</td>
-            <td>eng</td>
-        </tr>
-        <tr style="background-color: #ffe4b5;">
-            <td><b>12:00 - 1:00</b></td>
-            <td colspan="6"style="text-align:center";><b>LUNCH</b></td>
-        </tr>
-        <tr>
-            <td><b>1:00 - 3:00</b></td>
-            <td>web</td>
-            <td>free</td>
-            <td>mentor meet</td>
-            <td>free</td>
-            <td>web</td>
-            <td>eng</td>
-            </tr>
             <tr>
-               <td><b>3:00 - 5:00</b></td>
-            <td>free</td>
-            <td colspan="3"style="text-align:center";>pyt</td>
-            <td colspan="3"style="text-align:center";>free</td>
+                <th>Day</th>
+                <th>Slot 1</th>
+                <th>Slot 2</th>
+                <th>Slot 3</th>
+                <th>Break</th>
+                <th>Slot 4</th>
+                <th>Slot 5</th>
             </tr>
+
+            <tr>
+                <td>Monday</td>
+                <td>Cryptography</td>
+                <td>Web</td>
+                <td>Mentor Meet</td>
+                <td class="break">Break</td>
+                <td>Free Class</td>
+                <td>Free Class</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td>Cryptography</td>
+                <td>Web</td>
+                <td>Mentor Meet</td>
+                <td class="break">Break</td>
+                <td>Web</td>
+                <td>C Programming</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>Cryptography</td>
+                <td>C Programming</td>
+                <td>Mentor Meet</td>
+                <td class="break">Break</td>
+                <td>Free Class</td>
+                <td>Free Class</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td>Free Class</td>
+                <td>C Programming</td>
+                <td>Mentor Meet</td>
+                <td class="break">Break</td>
+                <td>Reasoning Ability</td>
+                <td>Free Class</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>Cryptography</td>
+                <td>Free Class</td>
+                <td>Mentor Meet</td>
+                <td class="break">Break</td>
+                <td>Free Class</td>
+                <td>Free Class</td>
+            </tr>
+
         </table>
-        <h3></h3>
-        <table border="1" cellspacing="0" cellpadding="10" align="center">
-        <tr style="background-color: #ffe4b5;">
-            <th>S.no</th>
-            <th>sub code</th>
-            <th>subject</th>
-        </tr>
-        <tr>
-            <td>1</td>
-            <td>19AI301</td>
-            <td>python</td>
-        </tr>
-        <tr>
-            <td>2</td>
-            <td>19AI404</td>
-            <td>web development</td>
-        </tr>
-        <tr>
-            <td>3</td>
-            <td>19EN101</td>
-            <td>communicative English</td>
-        </tr>
-        </table>
-    </center>
-</body> 
+
+    </div>
+
+</body>
 </html>
 
+```
+# OUTPUT:
 
-CSS
-
-
-            table{
-                background-color:rgb(127, 180, 244);
-                border:2px solid black;
-                width:50%;
-                text-align:center;
-                border-collapse:collapse;
-                padding:10px;
-            }
-            th{
-                border: 2px solid black;
-                text-align:center;
-                padding:10px;
-                font-family:"Footlight MT Light";
-            }
-            td{
-                text-align:center;
-                padding:10px;
-                border:2px solid black;
-                background-color:rgb(206, 231, 252);
-                font-family: "Palatino Linotype";
-            }
-            h3{
-                text-align:center;
-                font-family: "Lucida Calligraphy";
-            }
-            h2{
-                text-align: center;
-                font-family:"Eras Medium ITC" ;
-            }
-            body {
-                 font-family: "Montserrat Bold";
-                 background-color: rgb(215, 234, 255);
-            }
-
-views.py
-
-from django.shortcuts import render
-
-def home(request):
-    return render(request, 'timetable.html')
-
-urls.py
-
-from django.contrib import admin
-from django.urls import path
-from slot_app import views
-
-urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('', views.home)
-    
-]
-
-
-# OUTPUT
-<img width="1611" height="949" alt="image" src="https://github.com/user-attachments/assets/dabcb58f-6b83-45fd-9f9b-5a841b98e03d" />
-
-
-# RESULT
+![Timetable Output](output/Screenshot%202026-12-03%20212935.png)
+# RESULT:
 The program for creating slot timetable using basic HTML tags is executed successfully.
